@@ -65,7 +65,7 @@ A useful RAH system should eventually show:
 - Clear accounting of time, tokens, and compute.
 - The ability to reject changes that fail.
 
-## 7. Open questions
+## 7. Quality standard\n\nRAH will use a versioned set of separate quality and safety rubrics. The rubrics cover task performance, reasoning and planning, reliability, security, autonomy and permissions, evaluation integrity, recursive improvement, reproducibility and observability, resource efficiency, maintainability, and privacy. Security, authority, evaluation integrity, privacy, and evidence are hard release gates. A high average score cannot offset a failed gate. See [QUALITY_RUBRICS.md](QUALITY_RUBRICS.md).\n\n## 8. Open questions
 
 These must be resolved during planning:
 
