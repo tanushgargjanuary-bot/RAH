@@ -22,7 +22,7 @@ This is a planning-only repository. It must not contain executable application c
 - Build the smallest baseline that tests the agreed research objective.
 - Follow accepted decisions. Flag conflicts instead of guessing.
 - Keep provider integrations replaceable.
-- Add tests, setup instructions, and threat-model notes with each implementation chunk.
+- Add tests, setup instructions, and threat-model notes with each implementation chunk.\n- Map each implementation milestone to the applicable rubrics in [QUALITY_RUBRICS.md](QUALITY_RUBRICS.md).\n- Never report a single aggregate quality score without the individual rubric scores and gate status.
 - Do not add unrestricted shell, filesystem, or network access.
 - Do not implement self-modification before the evaluation and isolation requirements are defined.
 - Do not claim that a change improves intelligence without independent evidence.
