@@ -1,6 +1,6 @@
 # Roadmap
 
-RAH is in the planning phase. Each stage has an exit gate. Do not implement later stages before the earlier evidence exists.
+RAH is in the planning phase. Each stage has an exit gate. Do not implement later stages before the earlier evidence exists. All stage reviews must use [the quality and safety rubrics](QUALITY_RUBRICS.md). Hard release gates cannot be averaged away.
 
 ## P0 — Define the research target (current)
 
