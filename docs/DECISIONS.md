@@ -30,7 +30,7 @@ Record decisions here. Use **Proposed**, **Accepted**, **Rejected**, or **Supers
 - **Reason:** Reduce recurring cost and improve control over data.
 - **Open point:** Define when remote models are justified.
 
-## Decision template
+## D-005 — Separate quality and safety rubrics\n\n- **Status:** Accepted\n- **Decision:** RAH will use separate, evidence-based rubrics for task performance, reasoning and planning, reliability, security, autonomy and permissions, evaluation integrity, recursive improvement, reproducibility and observability, resource efficiency, maintainability, and privacy/data governance. Critical safety and evidence requirements are hard release gates. Scores must not be collapsed into a single average for promotion decisions.\n- **Reason:** A single vague goal or aggregate score can hide catastrophic weaknesses. Separate criteria make failures visible and testable.\n- **Consequence:** Every implementation stage and candidate experiment must identify applicable rubrics, acceptance criteria, evidence, and gate status. See [QUALITY_RUBRICS.md](QUALITY_RUBRICS.md).\n- **Review trigger:** After the first task domain and threat model are selected, and after any material incident or architecture change.\n\n## Decision template
 
 ### D-XXX — Title
 
