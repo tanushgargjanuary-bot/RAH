@@ -10,6 +10,8 @@ RAH is in the planning phase. Each stage has an exit gate. Do not implement late
 - [ ] Define local and remote model constraints.
 - [ ] Set time, token, and compute budgets.
 - [ ] Define permissions and human approval rules.
+- [ ] Set stage-specific rubric thresholds and regression limits.
+- [ ] Define the initial threat model and data classes.
 - [ ] Record the decisions in the decision log.
 
 **Exit gate:** a clear project brief and measurable first objective.
