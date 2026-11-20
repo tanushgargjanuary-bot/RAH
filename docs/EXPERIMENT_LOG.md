@@ -1,15 +1,23 @@
 # Experiment log
 
-Record each experiment with:
+No experiments have been run yet.
 
-- ID and date
-- Hypothesis
-- Baseline commit and model identifier
-- Exact change
-- Dataset or task-set version
-- Test and evaluation commands
-- Results, including failures
-- Runtime and resource cost
-- Decision: reject, revise, or propose for review
+Use this template for each future experiment:
+
+## EXP-XXX — Short title
+
+- **Date:**
+- **Hypothesis:**
+- **Baseline version:**
+- **Candidate change:**
+- **Model and configuration:**
+- **Task-set version:**
+- **Evaluation method:**
+- **Expected benefit:**
+- **Risk and cost:**
+- **Results:**
+- **Regression checks:**
+- **Decision:** Reject / Revise / Approve for human review
+- **Artifacts:**
 
 Do not record secrets, API keys, or private user data.

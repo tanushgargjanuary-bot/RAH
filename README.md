@@ -1,45 +1,42 @@
 # RAH — Recursive Agent Harness
 
-RAH is an experimental, model-agnostic agent harness. The long-term research goal is to study whether an agent can improve its own tools, workflows, and evaluation process through controlled experiments.
+RAH is a research and planning project. Its long-term goal is to explore controlled recursive improvement in AI agents.
 
-**Current stage: M0 — Foundation.** The first release will provide a small agent loop, an Ollama-compatible model client, a restricted tool registry, and tests. It will not modify its own source code.
+**This repository is intentionally planning-only.** It contains no executable application code. A separate implementation agent will build the software from the plans after the project goals, constraints, and architecture are sufficiently clear.
 
-## Principles
+## Project direction
 
-- Measure improvements. Do not assume that self-editing means increased intelligence.
-- Keep model access behind a small adapter.
-- Prefer local models and low-cost workflows.
-- Keep tool permissions explicit and narrow.
-- Test changes before accepting them.
-- Require human approval before persistent self-modification.
-- Record experiments so results can be reproduced.
+RAH should eventually support an agent that can:
 
-## Status
+1. Understand its own architecture and operating limits.
+2. Identify a specific weakness from observed evidence.
+3. Research and propose a change.
+4. Test the change in an isolated environment.
+5. Compare the result against a fixed baseline.
+6. Keep, reject, or revise the change based on evidence.
+7. Repeat this process within explicit resource and permission limits.
 
-See [the roadmap](docs/ROADMAP.md) and [architecture](docs/ARCHITECTURE.md). The project is under active development. Interfaces may change before the first tagged release.
+This is a research direction, not a claim that self-modification creates intelligence or leads to AGI.
 
-## Quick start
+## Planning documents
 
-Requirements: Python 3.11+ and a running Ollama instance.
+- [Project brief](docs/PROJECT_BRIEF.md) — purpose, boundaries, success criteria, open questions.
+- [Architecture plan](docs/ARCHITECTURE.md) — conceptual system design and trust boundaries.
+- [Roadmap](docs/ROADMAP.md) — staged development gates.
+- [Decision log](docs/DECISIONS.md) — recorded choices and unresolved decisions.
+- [Experiment log](docs/EXPERIMENT_LOG.md) — format for future evidence.
+- [Implementation handoff](docs/IMPLEMENTATION_HANDOFF.md) — instructions for the agent that will build the software.
 
-```bash
-git clone https://github.com/tanushgargjanuary-bot/RAH.git
-cd RAH
-python -m venv .venv
-# Linux/macOS
-source .venv/bin/activate
-# Windows PowerShell: .venv\\Scripts\\Activate.ps1
-pip install -e ".[dev]"
-ollama pull qwen3:4b
-rah --model qwen3:4b
-```
+## Working rules
 
-Set `OLLAMA_HOST` to use a different Ollama endpoint. Run tests with `python -m unittest discover -s tests`.
+- Plan before implementation.
+- Do not add executable code to this repository during the planning phase.
+- Separate the agent that proposes changes from the system that evaluates them.
+- Keep a fixed evaluation set to detect regressions.
+- Require human approval before a candidate change affects the trusted system.
+- Prefer local-first and low-cost options, but do not make them hard architectural limits.
+- Record assumptions and uncertainty. Do not present guesses as decisions.
 
-## Safety boundary
+## Current status
 
-RAH does not expose arbitrary shell execution or unrestricted file writes. Tools are explicitly registered. Later self-improvement stages must use isolated workspaces, reproducible evaluations, and human-reviewed promotion of changes.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
+**Planning phase.** No implementation has been approved. See the roadmap for the next planning gates.

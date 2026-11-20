@@ -1,66 +1,90 @@
 # Roadmap
 
-The roadmap is a set of gates. A stage is complete only when its acceptance checks pass.
+RAH is in the planning phase. Each stage has an exit gate. Do not implement later stages before the earlier evidence exists.
 
-## M0 — Foundation (current)
+## P0 — Define the research target (current)
 
-- [x] Private repository and project documentation
-- [x] Bounded agent loop
-- [x] Ollama chat adapter
-- [x] Explicit tool registry
-- [x] Basic tests for tool safety
-- [ ] Run tests and verify against a live local Ollama model
+- [ ] Choose the first task domain.
+- [ ] Define what a successful task result means.
+- [ ] Define a small initial evaluation set.
+- [ ] Define local and remote model constraints.
+- [ ] Set time, token, and compute budgets.
+- [ ] Define permissions and human approval rules.
+- [ ] Record the decisions in the decision log.
 
-**Exit gate:** repeatable local setup, passing tests, and a successful tool-call demonstration.
+**Exit gate:** a clear project brief and measurable first objective.
 
-## M1 — Evaluation
+## P1 — Specify the minimum architecture
 
-- Define a small, versioned task set.
-- Record prompts, model identifiers, tool traces, outcomes, and duration.
-- Add deterministic checks where possible.
-- Establish a baseline before changing the harness.
+- [ ] Choose the smallest set of components needed for the first objective.
+- [ ] Define component interfaces and data flow.
+- [ ] Define trace and experiment formats.
+- [ ] Define model adapter requirements.
+- [ ] Define the isolation strategy for candidate changes.
+- [ ] Review threat model and failure modes.
 
-**Exit gate:** evaluation runs produce comparable, machine-readable results.
+**Exit gate:** an implementation-ready specification with explicit open issues.
 
-## M2 — Improvement proposals
+## P2 — Build the baseline agent
 
-- Let the agent inspect its own documented architecture.
-- Generate specific, testable improvement proposals.
-- Require a predicted benefit, cost, risk, and validation plan.
-- Do not let the agent apply proposals automatically.
+A separate implementation agent will build this stage from the approved specification.
 
-**Exit gate:** proposals can be ranked against evidence and reviewed by a human.
+- [ ] Basic agent runtime.
+- [ ] Limited tool registry.
+- [ ] Model gateway for the selected runtime.
+- [ ] Task trace capture.
+- [ ] Automated tests and setup instructions.
 
-## M3 — Sandboxed modification
+**Exit gate:** reliable baseline task execution with reproducible traces.
 
-- Create isolated workspaces for candidate patches.
-- Run tests with time, memory, and network limits.
-- Compare candidate results with the baseline.
-- Keep the main working tree unchanged during experiments.
+## P3 — Build evaluation
 
-**Exit gate:** failed candidates are discarded; successful candidates produce reviewable patches.
+- [ ] Versioned task set.
+- [ ] Independent scoring.
+- [ ] Regression checks.
+- [ ] Held-out tasks.
+- [ ] Resource and reliability metrics.
 
-## M4 — Controlled recursive loop
+**Exit gate:** repeated evaluation runs produce comparable results.
 
-- Connect proposal, patch, test, evaluation, and experiment logging.
-- Add strict iteration and resource budgets.
-- Require human approval before promotion.
-- Detect regressions and repeated failed proposals.
+## P4 — Add improvement proposals
 
-**Exit gate:** a complete loop runs reproducibly without bypassing approval.
+- [ ] Analyse failures and performance traces.
+- [ ] Generate testable hypotheses.
+- [ ] Research possible solutions.
+- [ ] Estimate expected benefit, cost, and risk.
+- [ ] Require review before candidate generation.
 
-## M5 — Model-level research
+**Exit gate:** proposals are specific, evidence-based, and testable.
 
-- Study LoRA, fine-tuning, synthetic data, and distillation as separate experiments.
-- Compare model changes against the same held-out evaluation set.
-- Track compute, data provenance, and regressions.
+## P5 — Add isolated candidate experiments
 
-**Exit gate:** measured gains on held-out tasks, not self-reported improvement.
+- [ ] Create isolated candidate workspaces.
+- [ ] Apply one controlled change at a time.
+- [ ] Run tests under resource limits.
+- [ ] Compare with baseline and held-out tasks.
+- [ ] Preserve artifacts and experiment records.
 
-## Non-goals for the first release
+**Exit gate:** candidates can be accepted or rejected using evidence.
 
-- Autonomous access to the host shell
-- Unrestricted network access
-- Self-modifying production code
-- Automatic model-weight changes
-- Claims of AGI or intelligence growth without external evidence
+## P6 — Controlled recursive improvement
+
+- [ ] Connect observation, proposal, experiment, and review.
+- [ ] Set strict iteration and resource budgets.
+- [ ] Detect repeated failed proposals.
+- [ ] Require human approval for promotion.
+- [ ] Support rollback.
+
+**Exit gate:** the cycle runs repeatedly without bypassing its controls.
+
+## P7 — Model-level research
+
+Only after harness-level improvement is measurable:
+
+- [ ] Evaluate prompt and context changes separately.
+- [ ] Study synthetic data and distillation.
+- [ ] Study LoRA and fine-tuning.
+- [ ] Compare against held-out tasks.
+- [ ] Track compute cost and regressions.
+
+**Exit gate:** gains are measured on tasks not used to create the change.
