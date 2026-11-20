@@ -25,7 +25,7 @@ This is a research direction, not a claim that self-modification creates intelli
 - [Roadmap](docs/ROADMAP.md) — staged development gates.
 - [Decision log](docs/DECISIONS.md) — recorded choices and unresolved decisions.
 - [Experiment log](docs/EXPERIMENT_LOG.md) — format for future evidence.
-- [Implementation handoff](docs/IMPLEMENTATION_HANDOFF.md) — instructions for the agent that will build the software.
+- [Quality and safety rubrics](docs/QUALITY_RUBRICS.md) — measurable evaluation criteria, release gates, and experiment protocol.\n- [Implementation handoff](docs/IMPLEMENTATION_HANDOFF.md) — instructions for the agent that will build the software.
 
 ## Working rules
 
